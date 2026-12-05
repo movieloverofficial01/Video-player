@@ -18,7 +18,7 @@ jobs:
       - name: Create Capacitor project
         run: |
           mkdir -p www
-          cp index.html player.js www/
+          cp index.html www/index.html
           npm init -y
           npm i @capacitor/core @capacitor/cli @capacitor/android
           cat > capacitor.config.json <<'JSON'
