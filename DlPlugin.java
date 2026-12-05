@@ -125,6 +125,13 @@ public class DlPlugin extends Plugin {
   }
 
   @PluginMethod
+  public void ver(PluginCall call) {
+    JSObject o = new JSObject();
+    o.put("v", 3);
+    call.resolve(o);
+  }
+
+  @PluginMethod
   public void getVol(PluginCall call) {
     AudioManager am = (AudioManager) getContext().getSystemService(Context.AUDIO_SERVICE);
     int mx = am.getStreamMaxVolume(AudioManager.STREAM_MUSIC);
